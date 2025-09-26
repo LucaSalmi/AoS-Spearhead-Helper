@@ -25,7 +25,7 @@ struct AoS_Spearhead_HelperApp: App {
 
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MainView()
         }
         .modelContainer(sharedModelContainer)
     }
